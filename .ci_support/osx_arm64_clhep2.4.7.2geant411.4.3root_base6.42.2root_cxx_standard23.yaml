@@ -21,9 +21,9 @@ geant4:
 macos_machine:
 - arm64-apple-darwin20.0.0
 root_base:
-- 6.36.14
+- 6.42.2
 root_cxx_standard:
-- '20'
+- '23'
 target_platform:
 - osx-arm64
 zip_keys:
