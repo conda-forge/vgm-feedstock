@@ -1,5 +1,5 @@
 context:
-  version: "5.5"
+  version: "5-5-2"
 
 package:
   name: vgm
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/vmc-project/vgm/archive/refs/tags/v${{ version | replace(".", "-") }}.tar.gz
-  sha256: e39ba53c7e473620f06f9c2ac88fbb645a80ab77617cc2cdfdd5f8ef7a25e71e
+  sha256: ae91a69ae1069499e4658c7aa097b6fccacc63ffebb7ef78a3c0c3a19d5d70d1
 
 build:
-  number: 3
+  number: 0
   skip:
     - win
     - match(geant4, "<11.1")
