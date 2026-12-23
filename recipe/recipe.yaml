@@ -1,5 +1,5 @@
 context:
-  version: "5-5-2"
+  version: "5.5.2"
 
 package:
   name: vgm
@@ -44,9 +44,9 @@ tests:
       include:
         - VGM/volumes/IVolume.h
       files:
-        - lib/VGM-${{ version }}.0/VGMConfig.cmake
-        - lib/VGM-${{ version }}.0/VGMConfigVersion.cmake
-        - lib/VGM-${{ version }}.0/VGMTargets.cmake
+        - lib/VGM-${{ version }}/VGMConfig.cmake
+        - lib/VGM-${{ version }}/VGMConfigVersion.cmake
+        - lib/VGM-${{ version }}/VGMTargets.cmake
 
 about:
   homepage: https://vmc-project.github.io/
